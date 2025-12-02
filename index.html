@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>JS Advanced - Events</title>
+</head>
+
+<body>
+    <main>
+        <!-- "No, we have `cookie-clicker` at home..." eksempel -->
+        <section class="flex-col center">
+            <h1>"Cookie Clicker at home"</h1>
+            <p>Click count: <span id="counter">0</span></p>
+            <button class="cookie" id="counter-button"><span class="cookie-inner">🍪</span></button>
+        </section>
+
+
+        <!-- "blur"- og "focus"-events eksempel -->
+        <section class="flex-col card">
+            <h1>Focus/blur</h1>
+            <input type="text" name="text-example" id="blur-focus-input" value="I got blurred!">
+        </section>
+
+
+        <!-- "Form"-basert eksempel -->
+        <section class="card">
+            <div class="flex-col">
+                <h1>Form</h1>
+                <form id="login-form">
+                    <div class="flex-row">
+                        <label for="email">E-mail</label>
+                        <input type="email" name="email" id="email-input">
+                    </div>
+
+                    <div class="flex-row">
+                        <label for="password">Password</label>
+                        <input type="password" name="password" id="password-input">
+                    </div>
+
+                    <button type="submit">Logg inn</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
